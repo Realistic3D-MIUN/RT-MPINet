@@ -11,6 +11,8 @@ We present a real-time multiplane image (MPI) network. Unlike existing MPI based
 
 **Please head to the [Project Page](https://realistic3d-miun.github.io/Research/RT_MPINet/index.html) to see supplementary materials**
 
+![GIF Showing the Network Output](./RT_MPINet_Preview.gif)
+
 ## Setup
 
 1. Clone the repository:
