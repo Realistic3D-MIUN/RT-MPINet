@@ -28,8 +28,8 @@ We present a real-time multiplane image (MPI) network. Unlike existing MPI based
    ```
 
 
-## Checkpoints (Best Checkpoints Will Be Updated Soon)
-Pretrained model checkpoints should be placed in the `checkpoint/` directory. Example filenames:
+## Checkpoints
+Pretrained model checkpoints (trained on 40K COCO images) should be placed in the `checkpoint/` directory. Example filenames:
 - `checkpoint_RT_MPI_Small.pth`
 - `checkpoint_RT_MPI_Medium.pth`
 - `checkpoint_RT_MPI_Large.pth`
